@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "fiq",
+    "name": "FIQ Québec",
+    "description": "Fédération interprofessionnelle de la santé du Québec - Convention collective 2024-2028",
+    "source_url": "https://cpnsss.gouv.qc.ca/fileadmin/fichiers/Conventions_collectives/CC_2024-2028/FIQ_308__2023__2024-12-05_Vfinale_signee.pdf",
+    "period": "2024-12-15 to 2028-03-31"
+  },
+  {
+    "slug": "apts",
+    "name": "APTS Québec",
+    "description": "Alliance du personnel professionnel et technique de la santé et des services sociaux - Convention collective 2023-2028",
+    "source_url": "https://aptsq.com/media/z5ijsljn/convention_collective_apts_2023-2028.pdf",
+    "period": "2024-06-16 to 2028-03-31"
+  },
+  {
+    "slug": "scfp-69319515",
+    "name": "SCFP Québec",
+    "description": "Syndicat canadien de la fonction publique (FTQ) - Convention collective 2024-2028",
+    "source_url": "https://cpas.scfp.qc.ca/wp-content/uploads/2024/06/VF_SCFP-FTQ_-2023-2028.pdf",
+    "period": "2024-06-16 to 2028-03-31"
+  },
+  {
+    "slug": "fsq-csq",
+    "name": "FSQ-CSQ Québec",
+    "description": "Fédération de la santé du Québec (CSQ) - Convention collective 2024-2028",
+    "source_url": "https://cpnsss.gouv.qc.ca/fileadmin/fichiers/Conventions_collectives/CC_2024-2028_Version_administrative/FSQ-CSQ_305__2023__2025-01-15_adm_Final_Envoi_1_VF.pdf",
+    "period": "2024-10-25 to 2028-03-31"
+  }
+]
